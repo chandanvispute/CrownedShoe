@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crowned Shoe</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="crownedshoe3.png">
+  <style>
+    /* Header Styling */
+    header {
+      background-color: black;
+      border: 10px solid #00bfb6;
+      padding-bottom: 150px;
+      position: relative;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .logo img {
+      position: absolute;
+      left: 200px;
+      top: 50px;
+      width: 150px;
+    }
+
+    /* Hamburger Icon */
+    .navbar {
+      width: 65px;
+      display: block;
+      margin: 50px auto;
+      border: 4px solid #00bfb6;
+      position: absolute;
+      left: 70px;
+      top: 0px;
+      padding: 8px 10px;
+      transition: all 0.001s;
+      -webkit-transition: all 0.5s;
+      cursor: pointer;
+    }
+
+    .navbar div {
+      height: 5px;
+      background: white;
+      margin: 7px 0px 7px 0px;
+      border-radius: 25px;
+      transition: all 0.5s;
+      -webkit-transition: all 0.5s;
+    }
+
+    .two { width: 35px; }
+    .three { width: 50px; }
+    .navbar:hover div { width: 60px; }
+
+    /* Sidebar */
+    .sidenav {
+      height: 100%;
+      width: 0;
+      position: fixed;
+      z-index: 1;
+      top: 0;
+      left: 0;
+      background-color: black;
+      overflow-x: hidden;
+      transition: 0.5s;
+      padding-top: 60px;
+    }
+
+    .sidenav a {
+      font-family: courier;
+      padding: 0px 0px 0px 32px;
+      text-decoration: none;
+      font-size: 20px;
+      color: #818181;
+      display: block;
+      transition: 0.3s;
+      position: relative;
+    }
+
+    .sidenav a:hover {
+      color: #f1f1f1;
+    }
+
+    .sidenav .closebtn {
+      position: absolute;
+      top: 0;
+      right: 25px;
+      font-size: 36px;
+      margin-left: 50px;
+    }
+
+    @media screen and (max-height: 450px) {
+      .sidenav {padding-top: 15px;}
+      .sidenav a {font-size: 18px;}
+    }
+  </style>
+</head>
+<body>
+
+<!-- Side Navigation -->
+<div id="mySidenav" class="sidenav">
+  <img src="crowned_Ccpyin.jpg" style="width:50px;position:absolute;left:65px;">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <a href="#" style="top:180px;left:25px;">New Releases</a>
+  <a href="#" style="top:220px;left:25px;">Best Selling</a>
+  <a href="#" style="top:260px;left:25px;">Sport's Wear</a>
+  <a href="#" style="top:300px;left:25px;">Casual Wear</a>
+  <a href="#" style="top:340px;left:25px;">Men's Fashion</a>
+  <a href="#" style="top:380px;left:25px;">Women's Fashion</a>
+</div>
+
+<!-- Header with Navbar -->
+<header>
+  <nav>
+    <a class="navbar" onclick="openNav()">
+      <div></div>
+      <div class="two"></div>
+      <div class="three"></div>
+    </a>
+    <span class="logo"><img src="crownedshoe3cpy.jpg" alt="logo" /></span>
+    <span style="position:absolute;left:1350px;top:40px;"><img src="crowned_Ccpyin.jpg" style="width:50px;"></span>
+    <div style="position:absolute;left:180px;top:110px;color:white;font-family:courier;text-shadow:0 0 10px white,0 0 10px white,0 0 20px white,0 0 20px white;">
+      C r o w n e d S h o e
+    </div>
+  </nav>
+</header>
+
+
+    <main class="main-content">
+        <section class="featured-products">
+            <div class="section-header">
+                <h2>NEW ARRIVALS</h2>
+                <div class="underline"></div>
+            </div>
+            
+            <div class="product-showcase">
+                <div class="product-card">
+                    <div class="product-badge">NEW</div>
+                    <img src="crowned1.jpg" alt="Premium Sneakers" class="product-image">
+                    <div class="product-details">
+                        <h3>ORIGINAL AREA</h3>
+                        <p>See Winners Collection</p>
+                        <div class="price">135,000</div>
+                        <button class="add-to-cart">ADD TO CART</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-badge">BESTSELLER</div>
+                    <img src="whiteshoe.jpg" alt="Classic White" class="product-image">
+                    <div class="product-details">
+                        <h3>ORIGINAL CLASS FORM</h3>
+                        <p>See Winners Collection</p>
+                        <div class="price">135,000</div>
+                        <button class="add-to-cart">ADD TO CART</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <div class="about-container">
+                <h2>ABOUT US</h2>
+                <div class="underline"></div>
+                <div class="about-content">
+                    <p>Just thanks to the Mayor who asked, things welcome. Though most of us have the same true story here, you have to bring out some great views and ideas. Where are you up and forth? What is important does not be later interesting for us your preference for this year?</p>
+                    
+                    <p>General Board Members from the board are satisfied that they do not want to make sure they will work. For example, in order to be used for this, they need to put on a new business. On your own they want you focused better on what matters. Doing better at just the fourth time, there is no longer necessary improvement to them. You have to ask.</p>
+                    
+                    <p>General Directors advise our team members and advised about the purpose of the board as he belongs to or knows. This would help us to ensure that all members of the group are willing to share their own information. We can also provide a way to improve the overall performance of the board. Other people, such as the Board, are grateful to you when they are happy to meet them.</p>
+                    
+                    <p class="highlight-quote">What is the best one said.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter-section">
+            <div class="newsletter-container">
+                <h2>JOIN CROWNSHOE AND GET 15% OFF</h2>
+                <p>Sign up in October 2016, with access to newsletters and letters.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address">
+                    <button type="submit">SIGN UP</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>SHOP</h3>
+                <ul>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">Men's Collection</a></li>
+                    <li><a href="#">Women's Collection</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>HELP</h3>
+                <ul>
+                    <li><a href="#">Customer Service</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>ABOUT</h3>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Corporate</a></li>
+                    <li><a href="#">Investors</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            &copy; 2023 CROWNED SHOE. ALL RIGHTS RESERVED.
+        </div>
+    </footer>
+
+    <script>
+function openNav() {
+  document.getElementById("mySidenav").style.width = "500px";
+  document.body.style.backgroundColor = "rgba(0,0,0,0.4)";
+}
+
+function closeNav() {
+  document.getElementById("mySidenav").style.width = "0";
+  document.body.style.backgroundColor = "white";
+}
+</script>
+</body>
+</html>
